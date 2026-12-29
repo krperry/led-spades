@@ -1,0 +1,4 @@
+Welcome to LED Spades! Look at your cards, partner, and tell me how many
+tricks you will take. Spades are always trump.
+
+Who dares to bid nil?
